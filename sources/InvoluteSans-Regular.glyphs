@@ -60,15 +60,7 @@ code = "
 @SubstClass5 = [vowelsigne-bng2.pres.1 vowelsigne-bng2.init.2 vowelsignai-bng2.pres.1 vowelsignai-bng2.init.2];
 @SubstClass6 = [vowelsignucomb-bng2 vowelsignuucomb-bng2 vowelsignvocalicrcomb-bng2];
 @SubstClass7 = [vowelsignucomb-bng2.psts.1 vowelsignuucomb-bng2.psts.1 vowelsignvocalicrcomb-bng2.psts];
-@M2B_B_1 = [dda-bng2 ddha-bng2 ya-bng2];
-@M2B_M_1 = [aulength_signcandrabinducomb-bng2.rphf aulength-bng2.rphf];
-@M2B_B_2 = [a-bng2 aa-bng2 i-bng2 ii-bng2 ii-bng2.alt u-bng2 uu-bng2 vocalicr-bng2 vocalicr-bng2.alt e-bng2 ai-bng2 o-bng2 au-bng2 ka-bng2 kha-bng2 kha-bng2.alt ga-bng2 ga-bng2.alt gha-bng2 nga-bng2 ca-bng2 cha-bng2 ja-bng2 ja-bng2.alt jha-bng2 nya-bng2 dda-bng2 ddha-bng2 nna-bng2 ta-bng2 tha-bng2 da-bng2 dha-bng2 na-bng2 na-bng2.alt pa-bng2 pa-bng2.alt pha-bng2 ba-bng2 bha-bng2 ma-bng2 ya-bng2 ra-bng2 la-bng2 sha-bng2 sha-bng2.alt ssa-bng2 sa-bng2 sa-bng2.alt ha-bng2 rra-bng2 rha-bng2 yya-bng2 khandata-bng2 ka_signviramacomb_ka-bng2.akhn ka_signviramacomb_ta-bng2.akhn ka_signviramacomb_ta_signviramacomb_ralowerdiagonal-bng2.akhn ka_signviramacomb_ta_signviramacomb_ramiddlediagonal-bng2.akhn ka_signviramacomb_na-bng2.akhn ka_signviramacomb_na-bng2.akhn.alt ka_signviramacomb_ralowerdiagonal-bng2.blwf ka_signviramacomb_ma-bng2.akhn ka_signviramacomb_ramiddlediagonal-bng2.blwf ka_signviramacomb_la-bng2.akhn ka_signviramacomb_ssa-bng2.akhn ka_signviramacomb_ssa_signviramacomb_nna-bng2.akhn ka_signviramacomb_ssa_signviramacomb_ralowerdiagonal-bng2.akhn ka_signviramacomb_ssa_signviramacomb_ma-bng2.akhn ka_signviramacomb_sa-bng2.akhn kha_signviramacomb_ralowerdiagonal-bng2.blwf kha_signviramacomb_ralowerdiagonal-bng2.blwf.alt kha_signviramacomb_ramiddlediagonal-bng2.blwf kha_signviramacomb_ramiddlediagonal-bng2.blwf.alt ga_vowelsignucomb-bng2.blws ga_vowelsignucomb-bng2.blws.alt ga_signviramacomb_ga-bng2.akhn ga_signviramacomb_dha-bng2.akhn ga_signviramacomb_dha_signviramacomb_ramiddlediagonal-bng2.akhn ga_signviramacomb_na-bng2.akhn ga_signviramacomb_ralowerdiagonal-bng2.blwf ga_signviramacomb_ma-bng2.akhn ga_signviramacomb_ramiddlediagonal-bng2.blwf ga_signviramacomb_la-bng2.akhn gha_signviramacomb_na-bng2.akhn gha_signviramacomb_ralowerdiagonal-bng2.blwf gha_signviramacomb_ramiddlediagonal-bng2.blwf nga_signviramacomb_ka-bng2.half nga_signviramacomb_ka_signviramacomb_ramiddlediagonal-bng2.half nga_signviramacomb_ga-bng2.half nga_signviramacomb_ma-bng2.half nga_signviramacomb_ramiddlediagonal-bng2.blwf ca_signviramacomb_nya-bng2.akhn ca_signviramacomb_ramiddlediagonal-bng2.blwf cha_signviramacomb_ralowerdiagonal-bng2.blwf cha_signviramacomb_ramiddlediagonal-bng2.blwf ja_signviramacomb_ja-bng2.akhn ja_signviramacomb_ja_signviramacomb_ralowerdiagonal-bng2.akhn ja_signviramacomb_jha-bng2.akhn ja_signviramacomb_nya-bng2.akhn ja_signviramacomb_ralowerdiagonal-bng2.blwf ja_signviramacomb_ramiddlediagonal-bng2.blwf ja_signviramacomb_ramiddlediagonal-bng2.blwf.alt jha_signviramacomb_ramiddlediagonal-bng2.blwf nya_signviramacomb_ca-bng2.akhn nya_signviramacomb_cha-bng2.akhn nya_signviramacomb_ja-bng2.akhn nya_signviramacomb_jha-bng2.akhn dda_signviramacomb_dda-bng2.akhn dda_signviramacomb_ramiddlediagonal-bng2.blwf ddha_signviramacomb_ramiddlediagonal-bng2.blwf ddha_signviramacomb_ramiddlediagonal-bng2.blwf.1 nna_signviramacomb_dda-bng2.akhn nna_signviramacomb_dda_signviramacomb_ramiddlediagonal-bng2.akhn nna_signviramacomb_nna-bng2.akhn nna_signviramacomb_ralowerdiagonal-bng2.blwf nna_signviramacomb_ma-bng2.akhn nna_signviramacomb_ramiddlediagonal-bng2.blwf ta_signviramacomb_ta-bng2.akhn ta_signviramacomb_ta_signviramacomb_ralowerdiagonal-bng2.akhn ta_signviramacomb_tha-bng2.akhn ta_signviramacomb_na-bng2.akhn ta_signviramacomb_ralowerdiagonal-bng2.blwf ta_signviramacomb_la-bng2.akhn ta_signviramacomb_ma-bng2.akhn ta_signviramacomb_ramiddlediagonal-bng2.blwf ta_signviramacomb_ramiddlediagonal-bng2.blwf_vowelsignucomb-bng2 tha_signviramacomb_ralowerdiagonal-bng2.blwf tha_signviramacomb_ramiddlediagonal-bng2.blwf tha_signviramacomb_la-bng2.akhn da_signviramacomb_da-bng2.akhn da_signviramacomb_da_signviramacomb_ralowerdiagonal-bng2.akhn da_signviramacomb_dha-bng2.akhn da_signviramacomb_dha_signviramacomb_ralowerdiagonal-bng2.akhn da_signviramacomb_na-bng2.akhn da_signviramacomb_ralowerdiagonal-bng2.blwf da_signviramacomb_bha-bng2.akhn da_signviramacomb_bha_signviramacomb_ramiddlediagonal-bng2.akhn da_signviramacomb_ma-bng2.akhn da_signviramacomb_ramiddlediagonal-bng2.blwf da_signviramacomb_ramiddlediagonal-bng2.blwf.1 da_signviramacomb_ramiddlediagonal_vowelsignucomb-bng2.blwf da_signviramacomb_ramiddlediagonal_vowelsignuucomb-bng2.blwf dha_signviramacomb_na-bng2.akhn dha_signviramacomb_ma-bng2.akhn dha_signviramacomb_ramiddlediagonal-bng2.blwf na_signviramacomb_ja-bng2.akhn na_signviramacomb_dda-bng2.akhn na_signviramacomb_dda_signviramacomb_ramiddlediagonal-bng2.akhn na_signviramacomb_ta-bng2.akhn na_signviramacomb_ta-bng2.akhn_vowelsignucomb-bng2 na_signviramacomb_ta_signviramacomb_ralowerdiagonal-bng2.akhn na_signviramacomb_ta_signviramacomb_ramiddlediagonal-bng2.akhn na_signviramacomb_tha-bng2.akhn na_signviramacomb_tha_signviramacomb_ramiddlediagonal-bng2.akhn na_signviramacomb_dha-bng2.akhn na_signviramacomb_dha-bng2.akhn.alt na_signviramacomb_dha_signviramacomb_ramiddlediagonal-bng2.akhn na_signviramacomb_dha_signviramacomb_ramiddlediagonal-bng2.akhn.alt na_signviramacomb_na-bng2.akhn na_signviramacomb_na-bng2.akhn.alt na_signviramacomb_ralowerdiagonal-bng2.blwf na_signviramacomb_ralowerdiagonal-bng2.blwf.alt na_signviramacomb_ma-bng2.akhn na_signviramacomb_ma-bng2.akhn.alt na_signviramacomb_ramiddlediagonal-bng2.blwf na_signviramacomb_ramiddlediagonal-bng2.blwf.alt na_signviramacomb_sa-bng2.akhn na_signviramacomb_sa-bng2.akhn.alt pa_signviramacomb_ta-bng2.akhn pa_signviramacomb_ta-bng2.akhn_vowelsignucomb-bng2 pa_signviramacomb_ta_signviramacomb_ramiddlediagonal-bng2.akhn pa_signviramacomb_na-bng2.akhn pa_signviramacomb_pa-bng2.akhn pa_signviramacomb_ramiddlediagonal-bng2.blwf pa_signviramacomb_ramiddlediagonal-bng2.blwf.1 pa_signviramacomb_la-bng2.akhn pa_signviramacomb_sa-bng2.akhn pha_signviramacomb_ramiddlediagonal-bng2.blwf pha_signviramacomb_la-bng2.akhn ba_signviramacomb_ja-bng2.akhn ba_signviramacomb_da-bng2.akhn ba_signviramacomb_dha-bng2.akhn ba_signviramacomb_ramiddlediagonal-bng2.blwf ba_signviramacomb_la-bng2.akhn bha_signviramacomb_ramiddlediagonal-bng2.blwf bha_signviramacomb_la-bng2.akhn ma_signviramacomb_na-bng2.akhn ma_signviramacomb_pha-bng2.akhn ma_signviramacomb_ralowerdiagonal-bng2.blwf ma_signviramacomb_ralowerdiagonal_signviramacomb_ramiddlediagonal-bng2.blwf ma_signviramacomb_bha-bng2.akhn ma_signviramacomb_bha_signviramacomb_ramiddlediagonal-bng2.akhn ma_signviramacomb_ma-bng2.akhn ma_signviramacomb_ramiddlediagonal-bng2.blwf ma_signviramacomb_la-bng2.akhn ya_signviramacomb_ramiddlediagonal-bng2.blwf la_signviramacomb_ka-bng2.akhn la_signviramacomb_ga-bng2.akhn la_signviramacomb_ga-bng2.akhn_vowelsignucomb-bng2 la_signviramacomb_dda-bng2.akhn la_signviramacomb_pa-bng2.akhn la_signviramacomb_pha-bng2.akhn la_signviramacomb_ralowerdiagonal-bng2.blwf la_signviramacomb_bha-bng2.akhn la_signviramacomb_ma-bng2.akhn la_signviramacomb_ramiddlediagonal-bng2.blwf la_signviramacomb_la-bng2.akhn la_signviramacomb_sa-bng2.akhn sha_vowelsignucomb-bng2.blws sha_vowelsignucomb-bng2.blws.alt sha_signviramacomb_na-bng2.akhn sha_signviramacomb_na-bng2.akhn.alt sha_signviramacomb_ralowerdiagonal-bng2.blwf sha_signviramacomb_ralowerdiagonal-bng2.blwf.alt sha_signviramacomb_ma-bng2.akhn sha_signviramacomb_ma-bng2.akhn.alt sha_signviramacomb_ramiddlediagonal-bng2.blwf sha_signviramacomb_ramiddlediagonal-bng2.blwf.alt sha_signviramacomb_la-bng2.akhn sha_signviramacomb_la-bng2.akhn.alt ssa_signviramacomb_ka-bng2.akhn ssa_signviramacomb_ka_signviramacomb_ramiddlediagonal-bng2.akhn ssa_signviramacomb_nna-bng2.akhn ssa_signviramacomb_pha-bng2.akhn ssa_signviramacomb_ralowerdiagonal-bng2.blwf ssa_signviramacomb_ma-bng2.akhn ssa_signviramacomb_ramiddlediagonal-bng2.blwf sa_signviramacomb_ka-bng2.akhn sa_signviramacomb_ka_signviramacomb_ramiddlediagonal-bng2.akhn sa_signviramacomb_ka_signviramacomb_la-bng2.akhn sa_signviramacomb_kha-bng2.akhn sa_signviramacomb_ta-bng2.akhn sa_signviramacomb_ta_vowelsignucomb-bng2.akhn sa_signviramacomb_ta_signviramacomb_ramiddlediagonal-bng2.akhn sa_signviramacomb_tha-bng2.akhn sa_signviramacomb_na-bng2.akhn sa_signviramacomb_pha-bng2.akhn sa_signviramacomb_ralowerdiagonal-bng2.blwf sa_signviramacomb_ma-bng2.akhn sa_signviramacomb_ramiddlediagonal-bng2.blwf sa_signviramacomb_ramiddlediagonal-bng2.blwf.alt sa_signviramacomb_la-bng2.akhn ha_vowelsignucomb-bng2.blws ha_vowelsignvocalicrcomb-bng2.blws ha_signviramacomb_nna-bng2.akhn ha_signviramacomb_na-bng2.akhn ha_signviramacomb_ma-bng2.akhn ha_signviramacomb_ramiddlediagonal-bng2.blwf ha_signviramacomb_la-bng2.akhn ha_signviramacomb_ralowerdiagonal-bng2.blwf rra_signviramacomb_ramiddlediagonal-bng2 ddha_signviramacomb_ramiddlediagonal-bng2 yya_signviramacomb_ramiddlediagonal-bng2 signviramacomb_ralowerdiagonal-bng2.blwf.1 ramiddlediagonal-bng2 ralowerdiagonal-bng2 ga-bng2.psts gha-bng2.psts ka_signviramacomb_ssa-bng2.akhn.1 ca-bng2.psts cha-bng2.psts ddha-bng2.psts da-bng2.psts ca_signviramacomb_ramiddlediagonal-bng2.blwf.1 cha_signviramacomb_ralowerdiagonal-bng2.blwf.1 cha_signviramacomb_ramiddlediagonal-bng2.blwf.1 ka-bng2.rlig ba-bng2.rlig jha-bng2.rlig na-bng2.rlig na-bng2.alt.1 ra-bng2.rlig yya-bng2.pres ramiddlediagonal-bng2.rlig ralowerdiagonal-bng2.rlig dottedcircle];
-@M2B_B_3 = [tta-bng2 ttha-bng2 vowelsigni-bng2 vowelsignii-bng2 aulength-bng2 ka_signviramacomb_tta-bng2.akhn ka_signviramacomb_tta_signviramacomb_ramiddlediagonal-bng2.akhn tta_signviramacomb_tta-bng2.akhn tta_signviramacomb_ralowerdiagonal-bng2.blwf tta_signviramacomb_ma-bng2.akhn tta_signviramacomb_ramiddlediagonal-bng2.blwf tta_signviramacomb_ramiddlediagonal-bng2.blwf.1 ttha_vowelsignii-bng2.blws ttha_signviramacomb_ramiddlediagonal-bng2.blwf nna_signviramacomb_ttha-bng2.akhn na_signviramacomb_ttha-bng2.akhn pha_signviramacomb_tta-bng2.akhn ssa_signviramacomb_tta-bng2.akhn ssa_signviramacomb_tta_signviramacomb_ramiddlediagonal-bng2.akhn ssa_signviramacomb_ttha-bng2.akhn sa_signviramacomb_tta-bng2.akhn sa_signviramacomb_tta_signviramacomb_ramiddlediagonal-bng2.akhn vowelsigni-bng2.pres vowelsignii-bng2.psts aulength-bng2.psts vowelsigni-bng2.pres.1 vowelsignii-bng2.psts.1 aulength-bng2.psts.1 vowelsigni-bng2.psts tta-bng2.psts tta_signviramacomb_ralowerdiagonal-bng2.blwf.1];
-@M2B_M_2 = [vowelsignvocalicrcomb-bng2 vowelsignvocalicrrcomb-bng2 vowelsignvocaliclcomb-bng2 vowelsignvocalicllcomb-bng2];
-@M2B_B_4 = [vocalicr-bng2 vocalicr-bng2.alt ka-bng2 kha-bng2 kha-bng2.alt ga-bng2 ga-bng2.alt gha-bng2 nga-bng2 ca-bng2 cha-bng2 ja-bng2 ja-bng2.alt jha-bng2 nya-bng2 tta-bng2 ttha-bng2 dda-bng2 ddha-bng2 nna-bng2 ta-bng2 tha-bng2 da-bng2 dha-bng2 na-bng2 na-bng2.alt pa-bng2 pa-bng2.alt pha-bng2 ba-bng2 bha-bng2 ma-bng2 ya-bng2 ra-bng2 la-bng2 sha-bng2 sha-bng2.alt ssa-bng2 sa-bng2 sa-bng2.alt ha-bng2 rra-bng2 rha-bng2 yya-bng2 khandata-bng2 ka_signviramacomb_ka-bng2.akhn ka_signviramacomb_tta-bng2.akhn ka_signviramacomb_tta_signviramacomb_ramiddlediagonal-bng2.akhn ka_signviramacomb_ta-bng2.akhn ka_signviramacomb_ta_signviramacomb_ralowerdiagonal-bng2.akhn ka_signviramacomb_ta_signviramacomb_ramiddlediagonal-bng2.akhn ka_signviramacomb_na-bng2.akhn ka_signviramacomb_na-bng2.akhn.alt ka_signviramacomb_ralowerdiagonal-bng2.blwf ka_signviramacomb_ma-bng2.akhn ka_signviramacomb_ramiddlediagonal-bng2.blwf ka_signviramacomb_la-bng2.akhn ka_signviramacomb_ssa-bng2.akhn ka_signviramacomb_ssa_signviramacomb_nna-bng2.akhn ka_signviramacomb_ssa_signviramacomb_ralowerdiagonal-bng2.akhn ka_signviramacomb_ssa_signviramacomb_ma-bng2.akhn ka_signviramacomb_sa-bng2.akhn kha_signviramacomb_ralowerdiagonal-bng2.blwf kha_signviramacomb_ralowerdiagonal-bng2.blwf.alt kha_signviramacomb_ramiddlediagonal-bng2.blwf kha_signviramacomb_ramiddlediagonal-bng2.blwf.alt ga_signviramacomb_ga-bng2.akhn ga_signviramacomb_dha-bng2.akhn ga_signviramacomb_dha_signviramacomb_ramiddlediagonal-bng2.akhn ga_signviramacomb_na-bng2.akhn ga_signviramacomb_ralowerdiagonal-bng2.blwf ga_signviramacomb_ma-bng2.akhn ga_signviramacomb_ramiddlediagonal-bng2.blwf ga_signviramacomb_la-bng2.akhn gha_signviramacomb_na-bng2.akhn gha_signviramacomb_ralowerdiagonal-bng2.blwf gha_signviramacomb_ramiddlediagonal-bng2.blwf nga_signviramacomb_ka-bng2.half nga_signviramacomb_ka_signviramacomb_ramiddlediagonal-bng2.half nga_signviramacomb_ga-bng2.half nga_signviramacomb_ma-bng2.half nga_signviramacomb_ramiddlediagonal-bng2.blwf ca_signviramacomb_nya-bng2.akhn ca_signviramacomb_ramiddlediagonal-bng2.blwf cha_signviramacomb_ralowerdiagonal-bng2.blwf cha_signviramacomb_ramiddlediagonal-bng2.blwf ja_signviramacomb_ja-bng2.akhn ja_signviramacomb_ja_signviramacomb_ralowerdiagonal-bng2.akhn ja_signviramacomb_jha-bng2.akhn ja_signviramacomb_nya-bng2.akhn ja_signviramacomb_ralowerdiagonal-bng2.blwf ja_signviramacomb_ramiddlediagonal-bng2.blwf ja_signviramacomb_ramiddlediagonal-bng2.blwf.alt jha_signviramacomb_ramiddlediagonal-bng2.blwf nya_signviramacomb_ca-bng2.akhn nya_signviramacomb_cha-bng2.akhn nya_signviramacomb_ja-bng2.akhn nya_signviramacomb_jha-bng2.akhn tta_signviramacomb_tta-bng2.akhn tta_signviramacomb_ralowerdiagonal-bng2.blwf tta_signviramacomb_ma-bng2.akhn tta_signviramacomb_ramiddlediagonal-bng2.blwf tta_signviramacomb_ramiddlediagonal-bng2.blwf.1 ttha_signviramacomb_ramiddlediagonal-bng2.blwf dda_signviramacomb_dda-bng2.akhn dda_signviramacomb_ramiddlediagonal-bng2.blwf ddha_signviramacomb_ramiddlediagonal-bng2.blwf ddha_signviramacomb_ramiddlediagonal-bng2.blwf.1 nna_signviramacomb_ttha-bng2.akhn nna_signviramacomb_dda-bng2.akhn nna_signviramacomb_dda_signviramacomb_ramiddlediagonal-bng2.akhn nna_signviramacomb_nna-bng2.akhn nna_signviramacomb_ralowerdiagonal-bng2.blwf nna_signviramacomb_ma-bng2.akhn nna_signviramacomb_ramiddlediagonal-bng2.blwf ta_signviramacomb_ta-bng2.akhn ta_signviramacomb_ta_signviramacomb_ralowerdiagonal-bng2.akhn ta_signviramacomb_tha-bng2.akhn ta_signviramacomb_na-bng2.akhn ta_signviramacomb_ralowerdiagonal-bng2.blwf ta_signviramacomb_la-bng2.akhn ta_signviramacomb_ma-bng2.akhn ta_signviramacomb_ramiddlediagonal-bng2.blwf tha_signviramacomb_ralowerdiagonal-bng2.blwf tha_signviramacomb_ramiddlediagonal-bng2.blwf tha_signviramacomb_la-bng2.akhn da_signviramacomb_da-bng2.akhn da_signviramacomb_da_signviramacomb_ralowerdiagonal-bng2.akhn da_signviramacomb_dha-bng2.akhn da_signviramacomb_dha_signviramacomb_ralowerdiagonal-bng2.akhn da_signviramacomb_na-bng2.akhn da_signviramacomb_ralowerdiagonal-bng2.blwf da_signviramacomb_bha-bng2.akhn da_signviramacomb_bha_signviramacomb_ramiddlediagonal-bng2.akhn da_signviramacomb_ma-bng2.akhn da_signviramacomb_ramiddlediagonal-bng2.blwf da_signviramacomb_ramiddlediagonal-bng2.blwf.1 dha_signviramacomb_na-bng2.akhn dha_signviramacomb_ma-bng2.akhn dha_signviramacomb_ramiddlediagonal-bng2.blwf na_signviramacomb_ja-bng2.akhn na_signviramacomb_ttha-bng2.akhn na_signviramacomb_dda-bng2.akhn na_signviramacomb_dda_signviramacomb_ramiddlediagonal-bng2.akhn na_signviramacomb_ta-bng2.akhn na_signviramacomb_ta_signviramacomb_ralowerdiagonal-bng2.akhn na_signviramacomb_ta_signviramacomb_ramiddlediagonal-bng2.akhn na_signviramacomb_tha-bng2.akhn na_signviramacomb_tha_signviramacomb_ramiddlediagonal-bng2.akhn na_signviramacomb_dha-bng2.akhn na_signviramacomb_dha-bng2.akhn.alt na_signviramacomb_dha_signviramacomb_ramiddlediagonal-bng2.akhn na_signviramacomb_dha_signviramacomb_ramiddlediagonal-bng2.akhn.alt na_signviramacomb_na-bng2.akhn na_signviramacomb_na-bng2.akhn.alt na_signviramacomb_ralowerdiagonal-bng2.blwf na_signviramacomb_ralowerdiagonal-bng2.blwf.alt na_signviramacomb_ma-bng2.akhn na_signviramacomb_ma-bng2.akhn.alt na_signviramacomb_ramiddlediagonal-bng2.blwf na_signviramacomb_ramiddlediagonal-bng2.blwf.alt na_signviramacomb_sa-bng2.akhn na_signviramacomb_sa-bng2.akhn.alt pa_signviramacomb_ta-bng2.akhn pa_signviramacomb_ta_signviramacomb_ramiddlediagonal-bng2.akhn pa_signviramacomb_na-bng2.akhn pa_signviramacomb_pa-bng2.akhn pa_signviramacomb_ramiddlediagonal-bng2.blwf pa_signviramacomb_ramiddlediagonal-bng2.blwf.1 pa_signviramacomb_la-bng2.akhn pa_signviramacomb_sa-bng2.akhn pha_signviramacomb_tta-bng2.akhn pha_signviramacomb_ramiddlediagonal-bng2.blwf pha_signviramacomb_la-bng2.akhn ba_signviramacomb_ja-bng2.akhn ba_signviramacomb_da-bng2.akhn ba_signviramacomb_dha-bng2.akhn ba_signviramacomb_ramiddlediagonal-bng2.blwf ba_signviramacomb_la-bng2.akhn bha_signviramacomb_ramiddlediagonal-bng2.blwf bha_signviramacomb_la-bng2.akhn ma_signviramacomb_na-bng2.akhn ma_signviramacomb_pha-bng2.akhn ma_signviramacomb_ralowerdiagonal-bng2.blwf ma_signviramacomb_ralowerdiagonal_signviramacomb_ramiddlediagonal-bng2.blwf ma_signviramacomb_bha-bng2.akhn ma_signviramacomb_bha_signviramacomb_ramiddlediagonal-bng2.akhn ma_signviramacomb_ma-bng2.akhn ma_signviramacomb_ramiddlediagonal-bng2.blwf ma_signviramacomb_la-bng2.akhn ya_signviramacomb_ramiddlediagonal-bng2.blwf la_signviramacomb_ka-bng2.akhn la_signviramacomb_ga-bng2.akhn la_signviramacomb_ga-bng2.akhn_vowelsignucomb-bng2 la_signviramacomb_dda-bng2.akhn la_signviramacomb_pa-bng2.akhn la_signviramacomb_pha-bng2.akhn la_signviramacomb_ralowerdiagonal-bng2.blwf la_signviramacomb_bha-bng2.akhn la_signviramacomb_ma-bng2.akhn la_signviramacomb_ramiddlediagonal-bng2.blwf la_signviramacomb_la-bng2.akhn la_signviramacomb_sa-bng2.akhn sha_signviramacomb_na-bng2.akhn sha_signviramacomb_na-bng2.akhn.alt sha_signviramacomb_ralowerdiagonal-bng2.blwf sha_signviramacomb_ralowerdiagonal-bng2.blwf.alt sha_signviramacomb_ma-bng2.akhn sha_signviramacomb_ma-bng2.akhn.alt sha_signviramacomb_ramiddlediagonal-bng2.blwf sha_signviramacomb_ramiddlediagonal-bng2.blwf.alt sha_signviramacomb_la-bng2.akhn sha_signviramacomb_la-bng2.akhn.alt ssa_signviramacomb_ka-bng2.akhn ssa_signviramacomb_ka_signviramacomb_ramiddlediagonal-bng2.akhn ssa_signviramacomb_tta-bng2.akhn ssa_signviramacomb_tta_signviramacomb_ramiddlediagonal-bng2.akhn ssa_signviramacomb_ttha-bng2.akhn ssa_signviramacomb_nna-bng2.akhn ssa_signviramacomb_pha-bng2.akhn ssa_signviramacomb_ralowerdiagonal-bng2.blwf ssa_signviramacomb_ma-bng2.akhn ssa_signviramacomb_ramiddlediagonal-bng2.blwf sa_signviramacomb_ka-bng2.akhn sa_signviramacomb_ka_signviramacomb_ramiddlediagonal-bng2.akhn sa_signviramacomb_ka_signviramacomb_la-bng2.akhn sa_signviramacomb_kha-bng2.akhn sa_signviramacomb_tta-bng2.akhn sa_signviramacomb_tta_signviramacomb_ramiddlediagonal-bng2.akhn sa_signviramacomb_ta-bng2.akhn sa_signviramacomb_ta_signviramacomb_ramiddlediagonal-bng2.akhn sa_signviramacomb_tha-bng2.akhn sa_signviramacomb_na-bng2.akhn sa_signviramacomb_pha-bng2.akhn sa_signviramacomb_ralowerdiagonal-bng2.blwf sa_signviramacomb_ma-bng2.akhn sa_signviramacomb_ramiddlediagonal-bng2.blwf sa_signviramacomb_ramiddlediagonal-bng2.blwf.alt sa_signviramacomb_la-bng2.akhn ha_signviramacomb_nna-bng2.akhn ha_signviramacomb_na-bng2.akhn ha_signviramacomb_ma-bng2.akhn ha_signviramacomb_ramiddlediagonal-bng2.blwf ha_signviramacomb_la-bng2.akhn ha_signviramacomb_ralowerdiagonal-bng2.blwf rra_signviramacomb_ramiddlediagonal-bng2 ddha_signviramacomb_ramiddlediagonal-bng2 yya_signviramacomb_ramiddlediagonal-bng2 signviramacomb_ralowerdiagonal-bng2.blwf.1 ramiddlediagonal-bng2 ralowerdiagonal-bng2 ga-bng2.psts gha-bng2.psts ka_signviramacomb_ssa-bng2.akhn.1 ca-bng2.psts cha-bng2.psts tta-bng2.psts ddha-bng2.psts da-bng2.psts ca_signviramacomb_ramiddlediagonal-bng2.blwf.1 cha_signviramacomb_ralowerdiagonal-bng2.blwf.1 cha_signviramacomb_ramiddlediagonal-bng2.blwf.1 tta_signviramacomb_ralowerdiagonal-bng2.blwf.1 ka-bng2.rlig ba-bng2.rlig jha-bng2.rlig na-bng2.rlig na-bng2.alt.1 ra-bng2.rlig yya-bng2.pres ramiddlediagonal-bng2.rlig ralowerdiagonal-bng2.rlig];
-@M2B_B_5 = [ka-bng2 kha-bng2 kha-bng2.alt ga-bng2 ga-bng2.alt cha-bng2 ja-bng2 ja-bng2.alt ta-bng2 tha-bng2 da-bng2 na-bng2 na-bng2.alt pha-bng2 bha-bng2 la-bng2 sa-bng2 ha-bng2];
-@M2M_M_1 = [vowelsignucomb-bng2 signviramacomb_ralowerdiagonal-bng2.blwf signviramacomb_ramiddlediagonal-bng2.blwf];
-@M2M_B_1 = [signviramacomb_ralowerdiagonal-bng2.blwf signviramacomb_ramiddlediagonal-bng2.blwf];
+
 @KernClass_H = [H I];
 @KernClass_A = [A];
 @KernClass_B = [B D-F K L P R];
@@ -126,12 +118,9 @@ code = "
 @KernClass_d1 = [d];
 @KernClass_e = [e];
 @KernClass_h = [h];
-@KernClass_o = [o];";
+@KernClass_o = [o];
+";
 name = Classes;
-},
-{
-code = "";
-name = Marks;
 },
 {
 code = "
@@ -160,8 +149,8 @@ lookup SingleSubstitution5 { # GSUB lookup type SingleSubstitution
 } SingleSubstitution5;
 
 lookup SingleSubstitution6 { # GSUB lookup type SingleSubstitution
-    sub signcandrabinducomb-bng2 by .null;
-    sub aulength-bng2.rphf by .null;
+    sub signcandrabinducomb-bng2 by NULL;
+    sub aulength-bng2.rphf by NULL;
 } SingleSubstitution6;
 
 lookup SingleSubstitution7 { # GSUB lookup type SingleSubstitution
@@ -283,13 +272,6 @@ lookup SingleSubstitution26 { # GSUB lookup type SingleSubstitution
     sub @SubstClass6 by @SubstClass7;
 } SingleSubstitution26;
 
-lookup Ligature2 { # GSUB lookup type Ligature
-    sub signviramacomb-bng2 ba-bng2 by signviramacomb_ralowerdiagonal-bng2.blwf;
-    sub signviramacomb-bng2 ra-bng2 by signviramacomb_ramiddlediagonal-bng2.blwf;
-    sub signviramacomb-bng2 ramiddlediagonal-bng2 by signviramacomb_ramiddlediagonal-bng2.blwf;
-    sub signviramacomb-bng2 ralowerdiagonal-bng2 by signviramacomb_ralowerdiagonal-bng2.blwf;
-} Ligature2;
-
 lookup Ligature4 { # GSUB lookup type Ligature
     sub signviramacomb-bng2 ya-bng2 by signcandrabinducomb-bng2.rlig;
 } Ligature4;
@@ -305,113 +287,6 @@ lookup Ligature6 { # GSUB lookup type Ligature
     sub ba-bng2 signnuktacomb-bng2 by ra-bng2;
     sub ya-bng2 signnuktacomb-bng2 by yya-bng2;
 } Ligature6;
-
-lookup Ligature7 { # GSUB lookup type Ligature
-    sub ka-bng2 signviramacomb-bng2 ssa-bng2 signviramacomb-bng2 nna-bng2 by ka_signviramacomb_ssa_signviramacomb_nna-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 ssa-bng2 signviramacomb-bng2 na-bng2 by ka_signviramacomb_ssa_signviramacomb_nna-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 ssa-bng2 signviramacomb-bng2 ma-bng2 by ka_signviramacomb_ssa_signviramacomb_ma-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 ka-bng2 by ka_signviramacomb_ka-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 tta-bng2 by ka_signviramacomb_tta-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 ta-bng2 by ka_signviramacomb_ta-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 na-bng2 by ka_signviramacomb_na-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 ma-bng2 by ka_signviramacomb_ma-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 la-bng2 by ka_signviramacomb_la-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 ssa-bng2 by ka_signviramacomb_ssa-bng2.akhn;
-    sub ka-bng2 signviramacomb-bng2 sa-bng2 by ka_signviramacomb_sa-bng2.akhn;
-    sub ga-bng2 signviramacomb-bng2 ga-bng2 by ga_signviramacomb_ga-bng2.akhn;
-    sub ga-bng2 signviramacomb-bng2 dha-bng2 by ga_signviramacomb_dha-bng2.akhn;
-    sub ga-bng2 signviramacomb-bng2 na-bng2 by ga_signviramacomb_na-bng2.akhn;
-    sub ga-bng2 signviramacomb-bng2 ma-bng2 by ga_signviramacomb_ma-bng2.akhn;
-    sub ga-bng2 signviramacomb-bng2 la-bng2 by ga_signviramacomb_la-bng2.akhn;
-    sub gha-bng2 signviramacomb-bng2 na-bng2 by gha_signviramacomb_na-bng2.akhn;
-    sub ca-bng2 signviramacomb-bng2 nya-bng2 by ca_signviramacomb_nya-bng2.akhn;
-    sub ja-bng2 signviramacomb-bng2 ja-bng2 by ja_signviramacomb_ja-bng2.akhn;
-    sub ja-bng2 signviramacomb-bng2 jha-bng2 by ja_signviramacomb_jha-bng2.akhn;
-    sub ja-bng2 signviramacomb-bng2 nya-bng2 by ja_signviramacomb_nya-bng2.akhn;
-    sub nya-bng2 signviramacomb-bng2 ca-bng2 by nya_signviramacomb_ca-bng2.akhn;
-    sub nya-bng2 signviramacomb-bng2 cha-bng2 by nya_signviramacomb_cha-bng2.akhn;
-    sub nya-bng2 signviramacomb-bng2 ja-bng2 by nya_signviramacomb_ja-bng2.akhn;
-    sub nya-bng2 signviramacomb-bng2 jha-bng2 by nya_signviramacomb_jha-bng2.akhn;
-    sub tta-bng2 signviramacomb-bng2 tta-bng2 by tta_signviramacomb_tta-bng2.akhn;
-    sub tta-bng2 signviramacomb-bng2 ma-bng2 by tta_signviramacomb_ma-bng2.akhn;
-    sub dda-bng2 signviramacomb-bng2 dda-bng2 by dda_signviramacomb_dda-bng2.akhn;
-    sub nna-bng2 signviramacomb-bng2 ttha-bng2 by nna_signviramacomb_ttha-bng2.akhn;
-    sub nna-bng2 signviramacomb-bng2 dda-bng2 by nna_signviramacomb_dda-bng2.akhn;
-    sub nna-bng2 signviramacomb-bng2 nna-bng2 by nna_signviramacomb_nna-bng2.akhn;
-    sub nna-bng2 signviramacomb-bng2 na-bng2 by nna_signviramacomb_nna-bng2.akhn;
-    sub nna-bng2 signviramacomb-bng2 ma-bng2 by nna_signviramacomb_ma-bng2.akhn;
-    sub ta-bng2 signviramacomb-bng2 ta-bng2 by ta_signviramacomb_ta-bng2.akhn;
-    sub ta-bng2 signviramacomb-bng2 tha-bng2 by ta_signviramacomb_tha-bng2.akhn;
-    sub ta-bng2 signviramacomb-bng2 na-bng2 by ta_signviramacomb_na-bng2.akhn;
-    sub ta-bng2 signviramacomb-bng2 ma-bng2 by ta_signviramacomb_ma-bng2.akhn;
-    sub ta-bng2 signviramacomb-bng2 la-bng2 by ta_signviramacomb_la-bng2.akhn;
-    sub tha-bng2 signviramacomb-bng2 la-bng2 by tha_signviramacomb_la-bng2.akhn;
-    sub da-bng2 signviramacomb-bng2 da-bng2 by da_signviramacomb_da-bng2.akhn;
-    sub da-bng2 signviramacomb-bng2 dha-bng2 by da_signviramacomb_dha-bng2.akhn;
-    sub da-bng2 signviramacomb-bng2 na-bng2 by da_signviramacomb_na-bng2.akhn;
-    sub da-bng2 signviramacomb-bng2 bha-bng2 by da_signviramacomb_bha-bng2.akhn;
-    sub da-bng2 signviramacomb-bng2 ma-bng2 by da_signviramacomb_ma-bng2.akhn;
-    sub dha-bng2 signviramacomb-bng2 na-bng2 by dha_signviramacomb_na-bng2.akhn;
-    sub dha-bng2 signviramacomb-bng2 ma-bng2 by dha_signviramacomb_ma-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 ja-bng2 by na_signviramacomb_ja-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 ttha-bng2 by na_signviramacomb_ttha-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 dda-bng2 by na_signviramacomb_dda-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 ta-bng2 by na_signviramacomb_ta-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 tha-bng2 by na_signviramacomb_tha-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 dha-bng2 by na_signviramacomb_dha-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 na-bng2 by na_signviramacomb_na-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 ma-bng2 by na_signviramacomb_ma-bng2.akhn;
-    sub na-bng2 signviramacomb-bng2 sa-bng2 by na_signviramacomb_sa-bng2.akhn;
-    sub pa-bng2 signviramacomb-bng2 ta-bng2 by pa_signviramacomb_ta-bng2.akhn;
-    sub pa-bng2 signviramacomb-bng2 na-bng2 by pa_signviramacomb_na-bng2.akhn;
-    sub pa-bng2 signviramacomb-bng2 pa-bng2 by pa_signviramacomb_pa-bng2.akhn;
-    sub pa-bng2 signviramacomb-bng2 la-bng2 by pa_signviramacomb_la-bng2.akhn;
-    sub pa-bng2 signviramacomb-bng2 sa-bng2 by pa_signviramacomb_sa-bng2.akhn;
-    sub pha-bng2 signviramacomb-bng2 tta-bng2 by pha_signviramacomb_tta-bng2.akhn;
-    sub pha-bng2 signviramacomb-bng2 la-bng2 by pha_signviramacomb_la-bng2.akhn;
-    sub ba-bng2 signviramacomb-bng2 ja-bng2 by ba_signviramacomb_ja-bng2.akhn;
-    sub ba-bng2 signviramacomb-bng2 da-bng2 by ba_signviramacomb_da-bng2.akhn;
-    sub ba-bng2 signviramacomb-bng2 dha-bng2 by ba_signviramacomb_dha-bng2.akhn;
-    sub ba-bng2 signviramacomb-bng2 la-bng2 by ba_signviramacomb_la-bng2.akhn;
-    sub bha-bng2 signviramacomb-bng2 la-bng2 by bha_signviramacomb_la-bng2.akhn;
-    sub ma-bng2 signviramacomb-bng2 na-bng2 by ma_signviramacomb_na-bng2.akhn;
-    sub ma-bng2 signviramacomb-bng2 pha-bng2 by ma_signviramacomb_pha-bng2.akhn;
-    sub ma-bng2 signviramacomb-bng2 bha-bng2 by ma_signviramacomb_bha-bng2.akhn;
-    sub ma-bng2 signviramacomb-bng2 ma-bng2 by ma_signviramacomb_ma-bng2.akhn;
-    sub ma-bng2 signviramacomb-bng2 la-bng2 by ma_signviramacomb_la-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 ka-bng2 by la_signviramacomb_ka-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 ga-bng2 by la_signviramacomb_ga-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 dda-bng2 by la_signviramacomb_dda-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 pa-bng2 by la_signviramacomb_pa-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 pha-bng2 by la_signviramacomb_pha-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 bha-bng2 by la_signviramacomb_bha-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 ma-bng2 by la_signviramacomb_ma-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 la-bng2 by la_signviramacomb_la-bng2.akhn;
-    sub la-bng2 signviramacomb-bng2 sa-bng2 by la_signviramacomb_sa-bng2.akhn;
-    sub sha-bng2 signviramacomb-bng2 na-bng2 by sha_signviramacomb_na-bng2.akhn;
-    sub sha-bng2 signviramacomb-bng2 ma-bng2 by sha_signviramacomb_ma-bng2.akhn;
-    sub sha-bng2 signviramacomb-bng2 la-bng2 by sha_signviramacomb_la-bng2.akhn;
-    sub ssa-bng2 signviramacomb-bng2 ka-bng2 by ssa_signviramacomb_ka-bng2.akhn;
-    sub ssa-bng2 signviramacomb-bng2 tta-bng2 by ssa_signviramacomb_tta-bng2.akhn;
-    sub ssa-bng2 signviramacomb-bng2 ttha-bng2 by ssa_signviramacomb_ttha-bng2.akhn;
-    sub ssa-bng2 signviramacomb-bng2 nna-bng2 by ssa_signviramacomb_nna-bng2.akhn;
-    sub ssa-bng2 signviramacomb-bng2 pha-bng2 by ssa_signviramacomb_pha-bng2.akhn;
-    sub ssa-bng2 signviramacomb-bng2 ma-bng2 by ssa_signviramacomb_ma-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 ka-bng2 signviramacomb-bng2 la-bng2 by sa_signviramacomb_ka_signviramacomb_la-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 ka-bng2 by sa_signviramacomb_ka-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 kha-bng2 by sa_signviramacomb_kha-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 tta-bng2 by sa_signviramacomb_tta-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 ta-bng2 by sa_signviramacomb_ta-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 tha-bng2 by sa_signviramacomb_tha-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 na-bng2 by sa_signviramacomb_na-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 pha-bng2 by sa_signviramacomb_pha-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 ma-bng2 by sa_signviramacomb_ma-bng2.akhn;
-    sub sa-bng2 signviramacomb-bng2 la-bng2 by sa_signviramacomb_la-bng2.akhn;
-    sub ha-bng2 signviramacomb-bng2 nna-bng2 by ha_signviramacomb_nna-bng2.akhn;
-    sub ha-bng2 signviramacomb-bng2 na-bng2 by ha_signviramacomb_na-bng2.akhn;
-    sub ha-bng2 signviramacomb-bng2 ma-bng2 by ha_signviramacomb_ma-bng2.akhn;
-    sub ha-bng2 signviramacomb-bng2 la-bng2 by ha_signviramacomb_la-bng2.akhn;
-} Ligature7;
 
 lookup Ligature8 { # GSUB lookup type Ligature
     sub ga-bng2 signviramacomb-bng2 by ga_signviramacomb-bng2.half;
@@ -572,11 +447,6 @@ lookup ChainingContext10 { # GSUB lookup type ChainingContext
     sub aulength-bng2.rphf' lookup SingleSubstitution5 aulength-bng2' lookup SingleSubstitution5;
 } ChainingContext10;
 
-lookup SingleSubstitution1 { # GSUB lookup type SingleSubstitution
-    sub vowelsigne-bng2 by vowelsigne-bng2.init;
-    sub vowelsignai-bng2 by vowelsignai-bng2.init;
-} SingleSubstitution1;
-
 lookup ChainingContext11 { # GSUB lookup type ChainingContext
     sub @CG_8 pa_signviramacomb_ramiddlediagonal-bng2.blwf' lookup SingleSubstitution7;
 } ChainingContext11;
@@ -683,10 +553,6 @@ lookup ChainingContext33 { # GSUB lookup type ChainingContext
 lookup ChainingContext34 { # GSUB lookup type ChainingContext
     sub @SubstClass1 @CG_23' lookup SingleSubstitution23;
 } ChainingContext34;
-
-lookup SingleSubstitution24 { # GSUB lookup type SingleSubstitution
-    sub @SubstClass3 by @SubstClass4;
-} SingleSubstitution24;
 
 lookup Ligature13 { # GSUB lookup type Ligature
     sub aulength-bng2.rphf signcandrabinducomb-bng2 by aulength_signcandrabinducomb-bng2.rphf;
@@ -805,12 +671,7 @@ name = Lookups;
 );
 features = (
 {
-automatic = 1;
 code = "
-
-script DFLT; # Default
-    lookup Ligature2;
-
 script beng; # Bengali
     sub ba-bng2 signviramacomb-bng2 by signviramacomb_ralowerdiagonal-bng2.blwf;
     sub ra-bng2 signviramacomb-bng2 by signviramacomb_ramiddlediagonal-bng2.blwf;
@@ -818,11 +679,17 @@ script beng; # Bengali
     sub ralowerdiagonal-bng2 signviramacomb-bng2 by signviramacomb_ralowerdiagonal-bng2.blwf;
 
 script bng2; # Bengali v.2
-    lookup Ligature2;";
+
+lookup Ligature2 { # GSUB lookup type Ligature
+    sub signviramacomb-bng2 ba-bng2 by signviramacomb_ralowerdiagonal-bng2.blwf;
+    sub signviramacomb-bng2 ra-bng2 by signviramacomb_ramiddlediagonal-bng2.blwf;
+    sub signviramacomb-bng2 ramiddlediagonal-bng2 by signviramacomb_ramiddlediagonal-bng2.blwf;
+    sub signviramacomb-bng2 ralowerdiagonal-bng2 by signviramacomb_ralowerdiagonal-bng2.blwf;
+} Ligature2;
+";
 tag = blwf;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -836,7 +703,6 @@ script bng2; # Bengali v.2
 tag = pstf;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -850,7 +716,6 @@ script bng2; # Bengali v.2
 tag = rphf;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -864,21 +729,117 @@ script bng2; # Bengali v.2
 tag = nukt;
 },
 {
-automatic = 1;
 code = "
-
-script DFLT; # Default
-    lookup Ligature7;
-
-script beng; # Bengali
-    lookup Ligature7;
-
-script bng2; # Bengali v.2
-    lookup Ligature7;";
+lookup Ligature7 { # GSUB lookup type Ligature
+    sub ka-bng2 signviramacomb-bng2 ssa-bng2 signviramacomb-bng2 nna-bng2 by ka_signviramacomb_ssa_signviramacomb_nna-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 ssa-bng2 signviramacomb-bng2 na-bng2 by ka_signviramacomb_ssa_signviramacomb_nna-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 ssa-bng2 signviramacomb-bng2 ma-bng2 by ka_signviramacomb_ssa_signviramacomb_ma-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 ka-bng2 by ka_signviramacomb_ka-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 tta-bng2 by ka_signviramacomb_tta-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 ta-bng2 by ka_signviramacomb_ta-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 na-bng2 by ka_signviramacomb_na-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 ma-bng2 by ka_signviramacomb_ma-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 la-bng2 by ka_signviramacomb_la-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 ssa-bng2 by ka_signviramacomb_ssa-bng2.akhn;
+    sub ka-bng2 signviramacomb-bng2 sa-bng2 by ka_signviramacomb_sa-bng2.akhn;
+    sub ga-bng2 signviramacomb-bng2 ga-bng2 by ga_signviramacomb_ga-bng2.akhn;
+    sub ga-bng2 signviramacomb-bng2 dha-bng2 by ga_signviramacomb_dha-bng2.akhn;
+    sub ga-bng2 signviramacomb-bng2 na-bng2 by ga_signviramacomb_na-bng2.akhn;
+    sub ga-bng2 signviramacomb-bng2 ma-bng2 by ga_signviramacomb_ma-bng2.akhn;
+    sub ga-bng2 signviramacomb-bng2 la-bng2 by ga_signviramacomb_la-bng2.akhn;
+    sub gha-bng2 signviramacomb-bng2 na-bng2 by gha_signviramacomb_na-bng2.akhn;
+    sub ca-bng2 signviramacomb-bng2 nya-bng2 by ca_signviramacomb_nya-bng2.akhn;
+    sub ja-bng2 signviramacomb-bng2 ja-bng2 by ja_signviramacomb_ja-bng2.akhn;
+    sub ja-bng2 signviramacomb-bng2 jha-bng2 by ja_signviramacomb_jha-bng2.akhn;
+    sub ja-bng2 signviramacomb-bng2 nya-bng2 by ja_signviramacomb_nya-bng2.akhn;
+    sub nya-bng2 signviramacomb-bng2 ca-bng2 by nya_signviramacomb_ca-bng2.akhn;
+    sub nya-bng2 signviramacomb-bng2 cha-bng2 by nya_signviramacomb_cha-bng2.akhn;
+    sub nya-bng2 signviramacomb-bng2 ja-bng2 by nya_signviramacomb_ja-bng2.akhn;
+    sub nya-bng2 signviramacomb-bng2 jha-bng2 by nya_signviramacomb_jha-bng2.akhn;
+    sub tta-bng2 signviramacomb-bng2 tta-bng2 by tta_signviramacomb_tta-bng2.akhn;
+    sub tta-bng2 signviramacomb-bng2 ma-bng2 by tta_signviramacomb_ma-bng2.akhn;
+    sub dda-bng2 signviramacomb-bng2 dda-bng2 by dda_signviramacomb_dda-bng2.akhn;
+    sub nna-bng2 signviramacomb-bng2 ttha-bng2 by nna_signviramacomb_ttha-bng2.akhn;
+    sub nna-bng2 signviramacomb-bng2 dda-bng2 by nna_signviramacomb_dda-bng2.akhn;
+    sub nna-bng2 signviramacomb-bng2 nna-bng2 by nna_signviramacomb_nna-bng2.akhn;
+    sub nna-bng2 signviramacomb-bng2 na-bng2 by nna_signviramacomb_nna-bng2.akhn;
+    sub nna-bng2 signviramacomb-bng2 ma-bng2 by nna_signviramacomb_ma-bng2.akhn;
+    sub ta-bng2 signviramacomb-bng2 ta-bng2 by ta_signviramacomb_ta-bng2.akhn;
+    sub ta-bng2 signviramacomb-bng2 tha-bng2 by ta_signviramacomb_tha-bng2.akhn;
+    sub ta-bng2 signviramacomb-bng2 na-bng2 by ta_signviramacomb_na-bng2.akhn;
+    sub ta-bng2 signviramacomb-bng2 ma-bng2 by ta_signviramacomb_ma-bng2.akhn;
+    sub ta-bng2 signviramacomb-bng2 la-bng2 by ta_signviramacomb_la-bng2.akhn;
+    sub tha-bng2 signviramacomb-bng2 la-bng2 by tha_signviramacomb_la-bng2.akhn;
+    sub da-bng2 signviramacomb-bng2 da-bng2 by da_signviramacomb_da-bng2.akhn;
+    sub da-bng2 signviramacomb-bng2 dha-bng2 by da_signviramacomb_dha-bng2.akhn;
+    sub da-bng2 signviramacomb-bng2 na-bng2 by da_signviramacomb_na-bng2.akhn;
+    sub da-bng2 signviramacomb-bng2 bha-bng2 by da_signviramacomb_bha-bng2.akhn;
+    sub da-bng2 signviramacomb-bng2 ma-bng2 by da_signviramacomb_ma-bng2.akhn;
+    sub dha-bng2 signviramacomb-bng2 na-bng2 by dha_signviramacomb_na-bng2.akhn;
+    sub dha-bng2 signviramacomb-bng2 ma-bng2 by dha_signviramacomb_ma-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 ja-bng2 by na_signviramacomb_ja-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 ttha-bng2 by na_signviramacomb_ttha-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 dda-bng2 by na_signviramacomb_dda-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 ta-bng2 by na_signviramacomb_ta-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 tha-bng2 by na_signviramacomb_tha-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 dha-bng2 by na_signviramacomb_dha-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 na-bng2 by na_signviramacomb_na-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 ma-bng2 by na_signviramacomb_ma-bng2.akhn;
+    sub na-bng2 signviramacomb-bng2 sa-bng2 by na_signviramacomb_sa-bng2.akhn;
+    sub pa-bng2 signviramacomb-bng2 ta-bng2 by pa_signviramacomb_ta-bng2.akhn;
+    sub pa-bng2 signviramacomb-bng2 na-bng2 by pa_signviramacomb_na-bng2.akhn;
+    sub pa-bng2 signviramacomb-bng2 pa-bng2 by pa_signviramacomb_pa-bng2.akhn;
+    sub pa-bng2 signviramacomb-bng2 la-bng2 by pa_signviramacomb_la-bng2.akhn;
+    sub pa-bng2 signviramacomb-bng2 sa-bng2 by pa_signviramacomb_sa-bng2.akhn;
+    sub pha-bng2 signviramacomb-bng2 tta-bng2 by pha_signviramacomb_tta-bng2.akhn;
+    sub pha-bng2 signviramacomb-bng2 la-bng2 by pha_signviramacomb_la-bng2.akhn;
+    sub ba-bng2 signviramacomb-bng2 ja-bng2 by ba_signviramacomb_ja-bng2.akhn;
+    sub ba-bng2 signviramacomb-bng2 da-bng2 by ba_signviramacomb_da-bng2.akhn;
+    sub ba-bng2 signviramacomb-bng2 dha-bng2 by ba_signviramacomb_dha-bng2.akhn;
+    sub ba-bng2 signviramacomb-bng2 la-bng2 by ba_signviramacomb_la-bng2.akhn;
+    sub bha-bng2 signviramacomb-bng2 la-bng2 by bha_signviramacomb_la-bng2.akhn;
+    sub ma-bng2 signviramacomb-bng2 na-bng2 by ma_signviramacomb_na-bng2.akhn;
+    sub ma-bng2 signviramacomb-bng2 pha-bng2 by ma_signviramacomb_pha-bng2.akhn;
+    sub ma-bng2 signviramacomb-bng2 bha-bng2 by ma_signviramacomb_bha-bng2.akhn;
+    sub ma-bng2 signviramacomb-bng2 ma-bng2 by ma_signviramacomb_ma-bng2.akhn;
+    sub ma-bng2 signviramacomb-bng2 la-bng2 by ma_signviramacomb_la-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 ka-bng2 by la_signviramacomb_ka-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 ga-bng2 by la_signviramacomb_ga-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 dda-bng2 by la_signviramacomb_dda-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 pa-bng2 by la_signviramacomb_pa-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 pha-bng2 by la_signviramacomb_pha-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 bha-bng2 by la_signviramacomb_bha-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 ma-bng2 by la_signviramacomb_ma-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 la-bng2 by la_signviramacomb_la-bng2.akhn;
+    sub la-bng2 signviramacomb-bng2 sa-bng2 by la_signviramacomb_sa-bng2.akhn;
+    sub sha-bng2 signviramacomb-bng2 na-bng2 by sha_signviramacomb_na-bng2.akhn;
+    sub sha-bng2 signviramacomb-bng2 ma-bng2 by sha_signviramacomb_ma-bng2.akhn;
+    sub sha-bng2 signviramacomb-bng2 la-bng2 by sha_signviramacomb_la-bng2.akhn;
+    sub ssa-bng2 signviramacomb-bng2 ka-bng2 by ssa_signviramacomb_ka-bng2.akhn;
+    sub ssa-bng2 signviramacomb-bng2 tta-bng2 by ssa_signviramacomb_tta-bng2.akhn;
+    sub ssa-bng2 signviramacomb-bng2 ttha-bng2 by ssa_signviramacomb_ttha-bng2.akhn;
+    sub ssa-bng2 signviramacomb-bng2 nna-bng2 by ssa_signviramacomb_nna-bng2.akhn;
+    sub ssa-bng2 signviramacomb-bng2 pha-bng2 by ssa_signviramacomb_pha-bng2.akhn;
+    sub ssa-bng2 signviramacomb-bng2 ma-bng2 by ssa_signviramacomb_ma-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 ka-bng2 signviramacomb-bng2 la-bng2 by sa_signviramacomb_ka_signviramacomb_la-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 ka-bng2 by sa_signviramacomb_ka-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 kha-bng2 by sa_signviramacomb_kha-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 tta-bng2 by sa_signviramacomb_tta-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 ta-bng2 by sa_signviramacomb_ta-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 tha-bng2 by sa_signviramacomb_tha-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 na-bng2 by sa_signviramacomb_na-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 pha-bng2 by sa_signviramacomb_pha-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 ma-bng2 by sa_signviramacomb_ma-bng2.akhn;
+    sub sa-bng2 signviramacomb-bng2 la-bng2 by sa_signviramacomb_la-bng2.akhn;
+    sub ha-bng2 signviramacomb-bng2 nna-bng2 by ha_signviramacomb_nna-bng2.akhn;
+    sub ha-bng2 signviramacomb-bng2 na-bng2 by ha_signviramacomb_na-bng2.akhn;
+    sub ha-bng2 signviramacomb-bng2 ma-bng2 by ha_signviramacomb_ma-bng2.akhn;
+    sub ha-bng2 signviramacomb-bng2 la-bng2 by ha_signviramacomb_la-bng2.akhn;
+} Ligature7;
+";
 tag = akhn;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -892,7 +853,6 @@ script bng2; # Bengali v.2
 tag = half;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -939,7 +899,6 @@ script bng2; # Bengali v.2
 tag = pres;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -953,7 +912,6 @@ script bng2; # Bengali v.2
 tag = vatu;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -967,7 +925,6 @@ script bng2; # Bengali v.2
 tag = blws;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -1032,21 +989,15 @@ script bng2; # Bengali v.2
 tag = psts;
 },
 {
-automatic = 1;
 code = "
-
-script DFLT; # Default
-    lookup SingleSubstitution1;
-
-script beng; # Bengali
-    lookup SingleSubstitution1;
-
-script bng2; # Bengali v.2
-    lookup SingleSubstitution1;";
+lookup SingleSubstitution1 { # GSUB lookup type SingleSubstitution
+    sub vowelsigne-bng2 by vowelsigne-bng2.init;
+    sub vowelsignai-bng2 by vowelsignai-bng2.init;
+} SingleSubstitution1;
+";
 tag = init;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -1063,7 +1014,6 @@ script bng2; # Bengali v.2
 tag = rlig;
 },
 {
-automatic = 1;
 code = "
 
 script DFLT; # Default
@@ -1092,44 +1042,22 @@ script bng2; # Bengali v.2
 tag = abvs;
 },
 {
-automatic = 1;
-code = "
-
-script DFLT; # Default
-    lookup SingleSubstitution24;
-
-script beng; # Bengali
-    lookup SingleSubstitution24;
-
-script bng2; # Bengali v.2
-    lookup SingleSubstitution24;";
+code = "sub @SubstClass3 by @SubstClass4;
+";
 tag = salt;
 },
 {
-automatic = 1;
-code = "
-
-featureNames {
-    name \"Letter Varition\"; # English - United States
-};
-script DFLT; # Default
-    lookup SingleSubstitution24;
-
-script beng; # Bengali
-    lookup SingleSubstitution24;
-
-script bng2; # Bengali v.2
-    lookup SingleSubstitution24;";
+code = "sub @SubstClass3 by @SubstClass4;
+";
 labels = (
 {
 language = dflt;
-value = "Letter Varition";
+value = "Letter Variation";
 }
 );
 tag = ss01;
 },
 {
-automatic = 1;
 code = "
 
 pos @KernClass_exclam @KernClass_exclam -48;
